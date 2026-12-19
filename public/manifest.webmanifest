@@ -1,0 +1,11 @@
+{
+  "name": "KlauzMeet",
+  "short_name": "KlauzMeet",
+  "description": "Experience the endless power of video conferencing",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
